@@ -1,0 +1,68 @@
+{
+  "measuredAt": "2026-12-04T04:06:56.172Z",
+  "network": "hardhat",
+  "contractComparisons": [
+    {
+      "operation": "P2P Direct Payment",
+      "baselineGas": 193459,
+      "optimizedGas": 58791,
+      "savingsPct": 69.61
+    },
+    {
+      "operation": "Escrow Create",
+      "baselineGas": 248793,
+      "optimizedGas": 179268,
+      "savingsPct": 27.94
+    },
+    {
+      "operation": "Escrow Fund",
+      "baselineGas": 82937,
+      "optimizedGas": 62510,
+      "savingsPct": 24.63
+    },
+    {
+      "operation": "Escrow Release",
+      "baselineGas": 68868,
+      "optimizedGas": 66881,
+      "savingsPct": 2.89
+    },
+    {
+      "operation": "Offline Single Settle",
+      "baselineGas": 140575,
+      "optimizedGas": 127392,
+      "savingsPct": 9.38
+    }
+  ],
+  "batchResults": [
+    {
+      "batchSize": 1,
+      "totalGas": 94849,
+      "avgGasPerPayment": 94849,
+      "savingsVsIndividualPct": 25.55
+    },
+    {
+      "batchSize": 5,
+      "totalGas": 284307,
+      "avgGasPerPayment": 56861,
+      "savingsVsIndividualPct": 55.37
+    },
+    {
+      "batchSize": 10,
+      "totalGas": 521236,
+      "avgGasPerPayment": 52124,
+      "savingsVsIndividualPct": 59.08
+    },
+    {
+      "batchSize": 20,
+      "totalGas": 994918,
+      "avgGasPerPayment": 49746,
+      "savingsVsIndividualPct": 60.95
+    },
+    {
+      "batchSize": 50,
+      "totalGas": 2417163,
+      "avgGasPerPayment": 48343,
+      "savingsVsIndividualPct": 62.05
+    }
+  ]
+}

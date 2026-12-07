@@ -1,0 +1,27 @@
+{
+  "name": "blockchain-p2p-payment",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Secure Blockchain-Based Peer-to-Peer Payment System Using Smart Contracts (B.Tech Final Year Project)",
+  "workspaces": [
+    "blockchain",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:chain": "npm --workspace=blockchain run node",
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "compile:contracts": "npm --workspace=blockchain run compile",
+    "test:contracts": "npm --workspace=blockchain run test",
+    "test:backend": "npm --workspace=backend run test",
+    "build:backend": "npm --workspace=backend run build",
+    "build:frontend": "npm --workspace=frontend run build",
+    "test": "npm run test:contracts && npm run test:backend",
+    "build": "npm run compile:contracts && npm run build:backend && npm run build:frontend"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

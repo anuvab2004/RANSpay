@@ -1,0 +1,11 @@
+{
+  "measuredAt": "2026-12-04T04:09:21.139Z",
+  "trials": 20,
+  "collateralPerTrialEth": "1.0",
+  "conflictingVoucherAmountEth": "0.8",
+  "offlineProvisionalEquivocationAcceptedPct": 100,
+  "onChainFirstSettlementSuccessPct": 100,
+  "onChainDoubleSpendPreventionPct": 100,
+  "replayRejectionPct": 100,
+  "expiredRejectionPct": 100
+}

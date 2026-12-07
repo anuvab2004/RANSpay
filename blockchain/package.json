@@ -1,0 +1,25 @@
+{
+  "name": "@p2p-payment/blockchain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hardhat smart contract workspace for the P2P payment system",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "node -e \"process.env.REPORT_GAS='true'; require('child_process').execSync('npx hardhat test', {stdio: 'inherit'})\"",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "check:network": "hardhat run scripts/check-network.ts",
+    "clean": "hardhat clean"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.28.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
